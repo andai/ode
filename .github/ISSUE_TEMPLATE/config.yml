@@ -4,8 +4,8 @@ contact_links:
     url: https://docs.andaihub.ai/ode
     about: How-to guides and answers to common questions.
   - name: Account or billing help
-    url: mailto:support@andaihub.ai
-    about: Questions about your account, plan, credits or payments. You can also use Help → Contact Us in Ode.
+    url: https://ode.andaihub.ai
+    about: Questions about your account, plan, credits or payments. In Ode, use Help Center → Contact Us, or email support@andaihub.ai.
   - name: Report a security vulnerability
     url: https://github.com/andai/ode/security/policy
     about: Please report security issues privately, not as a public issue.
