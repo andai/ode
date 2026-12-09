@@ -1,0 +1,74 @@
+name: Bug report
+description: Something in Ode doesn't work as expected.
+title: '[Bug] '
+labels: ['bug']
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report this. Issues are public, so please leave out passwords, API keys, payment details and anything private from your chats.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Describe the problem. Include any error message exactly as shown.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open …
+        2. Select …
+        3. See …
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect to happen?
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Chat and agents
+        - Agent teams (group chats)
+        - Image or video generation
+        - Files, pages and knowledge base
+        - Community
+        - Memory
+        - Scheduled tasks
+        - Account, plans and credits
+        - Settings
+        - Something else
+    validations:
+      required: true
+  - type: dropdown
+    id: device
+    attributes:
+      label: Device
+      options:
+        - Desktop browser
+        - Mobile browser
+        - Desktop app
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and version
+      placeholder: e.g. Chrome 131, Safari 18
+  - type: input
+    id: model
+    attributes:
+      label: Model, if relevant
+      placeholder: e.g. the model shown in the chat header
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots or recordings
+      description: Drag images or videos here. Blur anything private.
